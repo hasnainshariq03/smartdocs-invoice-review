@@ -1,0 +1,9 @@
+# SmartDocs submission checklist · Hasnain Shariq
+
+1. **Run it locally.** In `README.md`, follow the instructions for your operating system. Check that Tesseract has the English language data. Run the app and open the local URL in the browser.
+2. **Verify the same build.** Run `verify.py`. Then upload a clean invoice and the seeded duplicate yourself. Use the notes in `VERIFICATION.md` to explain why the damaged scan gave a wrong number and why the app blocked it.
+3. **Publish the folder contents, not the ZIP.** Create a GitHub repository named `smartdocs-invoice-review` (or choose another available name). If you use the web interface, open the repository’s upload page and drag in the extracted folder contents, keeping `samples/`, `templates/`, and `demo/` intact. Commit the files. [GitHub: add files to a repository](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
+4. **Check reviewer access.** Use a public repository only if you're comfortable publishing the fictional demo and it is allowed, or give reviewers access to a private repository. Open the README and follow its Demo link. Check that the video opens or downloads, and provide a separately shareable link too if the submission portal asks for one.
+5. **Submit the repository and demo links in your SmartDocs portal.** The README should open at the repo’s root. The council questions and verification log are separate files, linked in the README. The subtitles-only video is the fallback to a live deployment. The project-only AI transcript is included in AI_TRANSCRIPT.md. Do not share the full chat. Do not submit real invoices, a populated local database, passwords, keys, or your virtual environment.
+
+The package describes the AI-assisted implementation and testing. Before submitting as your own assessment, review the code, run the examples, and record only what you personally verified or changed.
